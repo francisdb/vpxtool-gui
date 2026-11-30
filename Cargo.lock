@@ -7248,9 +7248,9 @@ dependencies = [
 
 [[package]]
 name = "vpxtool"
-version = "0.40.3"
+version = "0.40.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "279f2404f15af54599900f2268a66ca19d83f3d6c56653a3d08f8fbfee4d3830"
+checksum = "4875edfd3ecf89ab9aee5d839c5a7c1e8fd8fccf87c54755b118ada3361212a0"
 dependencies = [
  "base64",
  "chrono",
